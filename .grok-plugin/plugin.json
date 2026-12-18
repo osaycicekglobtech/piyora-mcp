@@ -1,0 +1,14 @@
+{
+  "name": "piyora",
+  "version": "0.9.0",
+  "description": "Search public Piyora marketplace listings by city, quantity and budget, compare offers in one currency, find items to borrow, rent or swap, and prepare listings for seller review, through the hosted Piyora MCP server. Public search needs no account, key or payment.",
+  "author": {
+    "name": "AYC Global",
+    "url": "https://piyora.io"
+  },
+  "homepage": "https://piyora.io",
+  "repository": "https://github.com/osaycicekglobtech/piyora-mcp",
+  "license": "MIT",
+  "keywords": ["piyora", "piyora mcp", "piyora marketplace", "piyora listings"],
+  "logo": "assets/logo.png"
+}

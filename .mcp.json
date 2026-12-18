@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "piyora": {
+      "type": "http",
+      "url": "https://piyora.io/mcp"
+    }
+  }
+}
