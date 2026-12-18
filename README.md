@@ -4,6 +4,8 @@ Search physical items by city, quantity and budget. Compare costs in one currenc
 
 [Website](https://piyora.io) · [Documentation](https://piyora.io/docs) · [Privacy](https://piyora.io/privacy) · [Terms](https://piyora.io/terms) · [Support](https://piyora.io/contact)
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=piyora&config=%7B%22url%22%3A%22https%3A%2F%2Fpiyora.io%2Fmcp%22%7D)
+
 ## Connect
 
 Add https://piyora.io/mcp as a Streamable HTTP server. Public discovery does not require an account, key or payment. This repository contains client configuration for the hosted service. There is no local server to install.
